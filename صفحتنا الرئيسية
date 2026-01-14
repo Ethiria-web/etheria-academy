@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أكاديمية إيثيريا</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Arial", sans-serif;
+      background: #f9f9f9;
+      color: #222;
+      line-height: 1.8;
+    }
+    header {
+      background: #4a4a8a;
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      margin-top: 15px;
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .card {
+      background: #ececec;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.6em;
+      color: #333;
+    }
+    .card p {
+      margin-bottom: 0;
+    }
+    .highlight {
+      color: #4a4a8a;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      font-size: 0.9em;
+      color: #666;
+    }
+    a {
+      color: #4a4a8a;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>أكاديمية إيثيريا</h1>
+  <p>مؤسسة تعليمية تهدف إلى تطوير التفكير والانضباط لدى الطلبة</p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>عن الأكاديمية</h2>
+    <p>
+      أكاديمية إيثيريا هي مؤسسة تعليمية متخصصة في تطوير المهارات العقلية،
+      التحليلية والانضباط الشخصي للطلبة. تهدف الأكاديمية لبناء شخصيات قوية قادرة
+      على اتخاذ القرار وتحمل المسؤولية.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>برنامج <span class="highlight">L4</span></h2>
+    <p>
+      L4 هو مسار داخلي متقدم مخصص للطلبة ذوي القدرات المتميزة.
+      يعتمد على التفكير النقدي واتخاذ القرار تحت الضغط، ويُعد تجربة فريدة داخل الأكاديمية.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>التفاعل والمتابعة</h2>
+    <p>
+      لمتابعة الأكاديمية ومشاهدة آخر الأخبار والمستجدات، يمكنكم زيارة صفحتنا على فيسبوك:
+      <br />
+      <a href="#">صفحة أكاديمية إيثيريا الرسمية</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  © أكاديمية إيثيريا – جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
